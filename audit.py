@@ -7,11 +7,16 @@ Each check prints the actual rows, so the problems in DATA_ISSUES.md can be
 shown straight from the source data.
 """
 import sys
+import tomllib
 
 import duckdb
 
 DB = "data/gradebook.duckdb"
-AS_OF = "2026-11-20 12:00:00"
+with open("rules.toml", "rb") as f:
+    RULES = tomllib.load(f)
+AS_OF = RULES["as_of"]
+# Accounts left out of grades and class statistics (see check 2).
+EXCL = ", ".join(f"'{s}'" for s in RULES["population"]["exclude_students"])
 
 CHECKS = [
     (
@@ -36,7 +41,7 @@ CHECKS = [
     ),
     (
         "quiz3_q4: most students, and the stronger ones, chose an answer other than the key",
-        """
+        f"""
         WITH latest AS (
             SELECT * FROM responses
             QUALIFY row_number() OVER (PARTITION BY student_id, question_id
@@ -52,7 +57,7 @@ CHECKS = [
         JOIN questions q USING (question_id)
         JOIN overall o USING (student_id)
         JOIN enrollments e USING (student_id)
-        WHERE q.question_id = 'quiz3_q4' AND e.status = 'active' AND l.student_id <> 's9001'
+        WHERE q.question_id = 'quiz3_q4' AND e.status = 'active' AND l.student_id NOT IN ({EXCL})
         GROUP BY ALL ORDER BY l.answer
         """,
     ),
@@ -96,10 +101,10 @@ CHECKS = [
     ),
     (
         "Section sizes (active, real students): section C is small enough to identify people",
-        """
+        f"""
         SELECT section, count(*) AS n_active_students
         FROM enrollments
-        WHERE status = 'active' AND student_id <> 's9001'
+        WHERE status = 'active' AND student_id NOT IN ({EXCL})
         GROUP BY 1 ORDER BY 1
         """,
     ),
@@ -114,7 +119,7 @@ CHECKS = [
     (
         "Past-due work with nothing submitted (counts as 0), active students",
         f"""
-        WITH roster AS (SELECT student_id FROM enrollments WHERE status = 'active' AND student_id <> 's9001'),
+        WITH roster AS (SELECT student_id FROM enrollments WHERE status = 'active' AND student_id NOT IN ({EXCL})),
         subm AS (
             SELECT DISTINCT r.student_id, q.assessment_id FROM responses r JOIN questions q USING (question_id)
             UNION SELECT student_id, assessment_id FROM assignment_submissions)

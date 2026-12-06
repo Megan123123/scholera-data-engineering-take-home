@@ -34,4 +34,4 @@ counts_as_zero = true
 # Who gets a grade. Dropped students never do (syllabus). The ids below are
 # also left out; see DATA_ISSUES.md for why.
 [population]
-exclude_students = ["s9001"]
+exclude_students = ["s9001", "s9002"]   # test accounts, not students (DATA_ISSUES.md)
