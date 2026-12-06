@@ -1,0 +1,37 @@
+# Grading rules for CS 115, copied from data/syllabus.md.
+# Change a value here, or override it on the command line, then rerun:
+#   python grade.py --set late.penalty_per_day=0.05 --out /tmp/whatif.csv --compare grades.csv
+# Every key below is used by grade.py; nothing else is hard-coded.
+
+# Syllabus: "Grades are calculated as of the export time". Due dates and
+# "graded yet" are both judged against this moment (UTC).
+as_of = "2026-11-20 12:00:00"
+
+# Syllabus table. If a category has nothing that counts yet, the remaining
+# weights are scaled up so they add to 100% (rule 7).
+[weights]
+quiz = 0.30
+assignment = 0.40
+midterm = 0.30
+
+# Rule 2. Penalty is a share of the item's points_possible, per day late.
+[late]
+penalty_per_day = 0.10
+max_penalty = 0.50
+partial_day_counts_as_full = true   # "1 minute late is 1 day late"
+floor_at_zero = true                # not in the syllabus: a score never goes below 0
+
+# Rule 5. Drop this many lowest quizzes (by percentage), only if the student
+# has at least min_quizzes_counted quizzes that count.
+[drop]
+lowest_quizzes = 1
+min_quizzes_counted = 2
+
+# Rule 3. Past-due work with no submission counts as 0.
+[missing]
+counts_as_zero = true
+
+# Who gets a grade. Dropped students never do (syllabus). The ids below are
+# also left out; see DATA_ISSUES.md for why.
+[population]
+exclude_students = ["s9001"]
