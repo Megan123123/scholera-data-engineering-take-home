@@ -38,7 +38,7 @@ exclude_students = ["s9001", "s9002"]   # test accounts, not students (DATA_ISSU
 
 # Not a syllabus rule. For checking a suspected answer-key error without
 # touching the data: rescore listed multiple-choice questions against a new
-# key. Leave empty for real grades. Example:
+# key ("B|C" accepts both). Leave empty for real grades. Example:
 #   python grade.py --set 'what_if.answer_key_overrides={quiz3_q4="C"}' --out /tmp/k.csv --compare grades.csv
 [what_if]
 answer_key_overrides = {}

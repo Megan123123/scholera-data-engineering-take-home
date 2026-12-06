@@ -69,7 +69,8 @@ def build(rules):
         WHERE status = 'active' AND student_id NOT IN ({excluded})
     """)
 
-    # What-if only: rescore multiple-choice questions against a different key.
+    # What-if only: rescore multiple-choice questions against a different key
+    # ("B|C" accepts either answer).
     # Empty by default, so the recorded scores are used.
     overrides = rules.get("what_if", {}).get("answer_key_overrides", {})
     rows = ", ".join(f"('{q}', '{k}')" for q, k in overrides.items()) or "(NULL, NULL)"
@@ -83,7 +84,7 @@ def build(rules):
         SELECT r.response_id, r.student_id, r.question_id, q.number, q.assessment_id, q.topic,
                q.points, r.answer, r.submitted_at, r.graded_at,
                CASE WHEN r.graded_at > {as_of} OR r.score IS NULL THEN NULL
-                    WHEN k.new_key IS NOT NULL THEN CASE WHEN r.answer = k.new_key THEN q.points ELSE 0 END
+                    WHEN k.new_key IS NOT NULL THEN CASE WHEN list_contains(string_split(k.new_key, '|'), r.answer) THEN q.points ELSE 0 END
                     ELSE r.score END AS score
         FROM src.responses r
         JOIN src.questions q USING (question_id)
