@@ -1,5 +1,5 @@
 student_id,section,grade,tier,reasons,topics_below_50,missing_work_counted_as_0
-s1010,A,52.3,needs help,grade below 70 + 2+ topics below 50%,linked lists 16.7%; trees 33.3%; recursion 33.3%,
+s1010,A,52.3,needs help,grade below 70 + 2+ topics below 50%,linked lists 16.7%; recursion 33.3%; trees 33.3%,
 s1018,A,52.9,needs help,grade below 70 + 2+ topics below 50%,recursion 11.1%; hashing 15.4%; stacks and queues 18.8%,
 s1017,A,55.97,needs help,grade below 70 + 2+ topics below 50%,arrays 18.2%; hashing 30.8%; trees 41.7%,
 s1028,B,59.38,needs help,grade below 70,arrays 36.4%,

@@ -96,7 +96,7 @@ con.execute("""
     CREATE TABLE needs_help AS
     WITH low_topics AS (
         SELECT student_id, count(*) AS n_low,
-               string_agg(topic || ' ' || pct || '%', '; ' ORDER BY pct) AS low_topics
+               string_agg(topic || ' ' || pct || '%', '; ' ORDER BY pct, topic) AS low_topics
         FROM topic_by_student WHERE pct < 50 AND enough_evidence GROUP BY 1),
     zeros AS (
         SELECT student_id, string_agg(assessment_id, ' ' ORDER BY due_at) AS missing

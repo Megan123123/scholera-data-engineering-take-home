@@ -58,7 +58,7 @@ Either can be run without touching the data: `python grade.py --set 'what_if.ans
 
 | Student | Section | Grade | Why | Weakest topics |
 |---|---|---|---|---|
-| s1010 | A | 52.30 | grade, topics | linked lists 16.7%, trees 33.3%, recursion 33.3% |
+| s1010 | A | 52.30 | grade, topics | linked lists 16.7%, recursion 33.3%, trees 33.3% |
 | s1018 | A | 52.90 | grade, topics | recursion 11.1%, hashing 15.4%, stacks/queues 18.8% |
 | s1017 | A | 55.97 | grade, topics | arrays 18.2%, hashing 30.8%, trees 41.7% |
 | s1028 | B | 59.38 | grade | arrays 36.4% |
