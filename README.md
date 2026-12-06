@@ -1,3 +1,26 @@
+# Submission: where to look
+
+| File | What it is |
+|---|---|
+| [`grades.csv`](grades.csv) | Current grade per student, with every category's points, weight, dropped quiz, late penalties, regrades, and what's missing, ungraded or not due |
+| [`output/item_scores.csv`](output/item_scores.csv) | One row per student per quiz, assignment and midterm, with the response and submission ids it came from |
+| [`explanations.md`](explanations.md) | s1004, s1012, s1007 in plain words |
+| [`student_view.md`](student_view.md) | Page for s1018 |
+| [`professor_view.md`](professor_view.md) | Page for the professor |
+| [`reply_to_professor.md`](reply_to_professor.md) | Reply to the ranking request |
+| [`REPORT.md`](REPORT.md) | Data problems, how grades were checked, what's left |
+| [`DATA_ISSUES.md`](DATA_ISSUES.md) | Every data problem with the rows that show it |
+
+```bash
+pip install duckdb     # Python 3.11+
+python grade.py        # rules in rules.toml -> grades.csv
+python verify.py       # recomputes every grade independently; exits 1 on any mismatch
+```
+
+Code: `grade.py` (pipeline, one SQL step per syllabus rule), `rules.toml` (every rule value), `verify.py` (independent check), `audit.py` (data problems, with rows), `impact.py` (effect of each problem), `analysis.py` (topics, questions, who needs help).
+
+---
+
 # Make the gradebook explain itself
 
 At Scholera we want students to know what they don't know yet, and professors to know what's working and what isn't. Both start with grades that are right, and that you can explain.
