@@ -279,7 +279,8 @@ def compare(old_path, new_path):
         a, b = old.get(sid, {}).get("grade", ""), new.get(sid, {}).get("grade", "")
         if a != b and not (a and b and abs(float(a) - float(b)) < 0.005):
             moved.append((sid, a, b))
-    print(f"\n{len(moved)} of {len(new)} rows changed ({old_path} -> {new_path})")
+    n_graded = sum(1 for r in new.values() if r.get("status") == "graded")
+    print(f"\n{len(moved)} of {n_graded} graded students changed ({old_path} -> {new_path})")
     if moved:
         print(f"{'student':<9}{'before':>9}{'after':>9}{'change':>9}")
         for sid, a, b in sorted(moved, key=lambda m: -abs(float(m[2] or 0) - float(m[1] or 0))):
@@ -299,6 +300,9 @@ def main():
     args = ap.parse_args()
 
     rules = load_rules(args.rules, args.set)
+    total_w = sum(rules["weights"][c] for c in CATEGORIES)
+    if abs(total_w - 1) > 1e-9:
+        print(f"Note: weights add to {total_w:g}, not 1; each student's weights are rescaled to add to 1.")
     con = build(rules)
     write_csv(con, GRADE_SQL, args.out)
     items = args.items or ("output/item_scores.csv" if args.out == "grades.csv" else None)
