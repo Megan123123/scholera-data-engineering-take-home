@@ -43,7 +43,9 @@ def load_rules(path, overrides):
 
 
 def sql_list(values):
-    return ", ".join("'" + str(v).replace("'", "''") + "'" for v in values) or "NULL"
+    # An empty list must not become NOT IN (NULL): that is never true and
+    # would silently leave the roster empty.
+    return ", ".join("'" + str(v).replace("'", "''") + "'" for v in values) or "''"
 
 
 # ---------------------------------------------------------------- pipeline
