@@ -1,0 +1,24 @@
+student_id,section,grade,tier,reasons,topics_below_50,missing_work_counted_as_0
+s1010,A,52.3,needs help,grade below 70 + 2+ topics below 50%,linked lists 16.7%; trees 33.3%; recursion 33.3%,
+s1018,A,52.9,needs help,grade below 70 + 2+ topics below 50%,recursion 11.1%; hashing 15.4%; stacks and queues 18.8%,
+s1017,A,55.97,needs help,grade below 70 + 2+ topics below 50%,arrays 18.2%; hashing 30.8%; trees 41.7%,
+s1028,B,59.38,needs help,grade below 70,arrays 36.4%,
+s1042,B,62.5,needs help,grade below 70 + 2+ topics below 50%,stacks and queues 43.8%; recursion 44.4%; arrays 45.5%,
+s1041,B,62.9,needs help,grade below 70 + 2+ topics below 50%,hashing 30.8%; recursion 33.3%,
+s1021,A,63.07,needs help,grade below 70 + 2+ topics below 50%,recursion 27.8%; hashing 30.8%; stacks and queues 37.5%,
+s1022,A,63.17,needs help,grade below 70 + missing work,,hw3
+s1045,C,64.07,needs help,grade below 70 + 2+ topics below 50%,trees 41.7%; linked lists 44.4%,
+s1038,B,64.9,needs help,grade below 70,stacks and queues 25.0%,
+s1025,B,65.53,needs help,grade below 70 + 2+ topics below 50%,arrays 18.2%; hashing 30.8%,
+s1044,B,66.13,needs help,grade below 70 + missing work,,midterm
+s1008,A,68.33,needs help,grade below 70 + 2+ topics below 50%,linked lists 33.3%; trees 41.7%,
+s1024,A,69.2,needs help,grade below 70 + 2+ topics below 50%,arrays 18.2%; recursion 38.9%,
+s1039,B,69.67,needs help,grade below 70 + 2+ topics below 50% + missing work,arrays 22.2%; big-o 25.0%,quiz2
+s1046,C,73.17,needs help,2+ topics below 50%,arrays 36.4%; recursion 44.4%,
+s1027,B,75.0,needs help,2+ topics below 50%,stacks and queues 37.5%; recursion 46.2%,
+s1012,A,72.71,check in,missing work,,quiz5
+s1013,A,73.95,check in,missing work,,hw2
+s1020,A,74.52,check in,missing work,,hw1
+s1033,B,79.23,check in,missing work,hashing 30.8%,quiz3
+s1005,A,80.4,check in,missing work,,hw3
+s1026,B,88.23,check in,missing work,,quiz2

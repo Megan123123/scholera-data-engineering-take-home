@@ -1,0 +1,376 @@
+student_id,topic,questions,points,possible,pct,enough_evidence,evidence
+s1001,arrays,4,11,11,100.0,true,midterm_q1=5/5 quiz1_q3=2/2 quiz1_q4=2/2 quiz2_q5=2/2
+s1001,big-o,4,8,8,100.0,true,quiz1_q1=2/2 quiz1_q2=2/2 quiz1_q5=2/2 quiz4_q5=2/2
+s1001,hashing,5,11,13,84.6,true,midterm_q5=5/5 quiz4_q1=2/2 quiz4_q2=2/2 quiz4_q3=0/2 quiz4_q4=2/2
+s1001,heaps,1,0,2,0.0,false,quiz5_q5=0/2
+s1001,linked lists,6,18,18,100.0,true,midterm_q2=5/5 midterm_q7=5/5 quiz2_q1=2/2 quiz2_q2=2/2 quiz2_q3=2/2 quiz2_q4=2/2
+s1001,recursion,5,11,13,84.6,true,midterm_q6=5/5 quiz5_q1=2/2 quiz5_q2=0/2 quiz5_q3=2/2 quiz5_q4=2/2
+s1001,stacks and queues,5,16,16,100.0,true,midterm_q10=5/5 midterm_q3=5/5 quiz3_q1=2/2 quiz3_q2=2/2 quiz3_q3=2/2
+s1001,trees,3,11,12,91.7,true,midterm_q4=5/5 midterm_q8=4/5 quiz3_q5=2/2
+s1002,arrays,4,11,11,100.0,true,midterm_q1=5/5 quiz1_q3=2/2 quiz1_q4=2/2 quiz2_q5=2/2
+s1002,big-o,4,8,8,100.0,true,quiz1_q1=2/2 quiz1_q2=2/2 quiz1_q5=2/2 quiz4_q5=2/2
+s1002,hashing,5,8,13,61.5,true,midterm_q5=0/5 quiz4_q1=2/2 quiz4_q2=2/2 quiz4_q3=2/2 quiz4_q4=2/2
+s1002,heaps,1,2,2,100.0,false,quiz5_q5=2/2
+s1002,linked lists,6,12,18,66.7,true,midterm_q2=5/5 midterm_q7=3/5 quiz2_q1=2/2 quiz2_q2=0/2 quiz2_q3=2/2 quiz2_q4=0/2
+s1002,recursion,6,12,18,66.7,true,midterm_q6=5/5 midterm_q9=1/5 quiz5_q1=2/2 quiz5_q2=2/2 quiz5_q3=0/2 quiz5_q4=2/2
+s1002,stacks and queues,5,12,16,75.0,true,midterm_q10=3/5 midterm_q3=5/5 quiz3_q1=2/2 quiz3_q2=0/2 quiz3_q3=2/2
+s1002,trees,3,6,12,50.0,true,midterm_q4=0/5 midterm_q8=4/5 quiz3_q5=2/2
+s1003,arrays,4,11,11,100.0,true,midterm_q1=5/5 quiz1_q3=2/2 quiz1_q4=2/2 quiz2_q5=2/2
+s1003,big-o,4,8,8,100.0,true,quiz1_q1=2/2 quiz1_q2=2/2 quiz1_q5=2/2 quiz4_q5=2/2
+s1003,hashing,5,13,13,100.0,true,midterm_q5=5/5 quiz4_q1=2/2 quiz4_q2=2/2 quiz4_q3=2/2 quiz4_q4=2/2
+s1003,heaps,1,2,2,100.0,false,quiz5_q5=2/2
+s1003,linked lists,6,17,18,94.4,true,midterm_q2=5/5 midterm_q7=4/5 quiz2_q1=2/2 quiz2_q2=2/2 quiz2_q3=2/2 quiz2_q4=2/2
+s1003,recursion,6,8,18,44.4,true,midterm_q6=0/5 midterm_q9=2/5 quiz5_q1=2/2 quiz5_q2=0/2 quiz5_q3=2/2 quiz5_q4=2/2
+s1003,stacks and queues,5,15,16,93.8,true,midterm_q10=4/5 midterm_q3=5/5 quiz3_q1=2/2 quiz3_q2=2/2 quiz3_q3=2/2
+s1003,trees,3,12,12,100.0,true,midterm_q4=5/5 midterm_q8=5/5 quiz3_q5=2/2
+s1004,arrays,4,6,11,54.5,true,midterm_q1=0/5 quiz1_q3=2/2 quiz1_q4=2/2 quiz2_q5=2/2
+s1004,big-o,4,6,8,75.0,true,quiz1_q1=2/2 quiz1_q2=0/2 quiz1_q5=2/2 quiz4_q5=2/2
+s1004,hashing,5,11,13,84.6,true,midterm_q5=5/5 quiz4_q1=2/2 quiz4_q2=0/2 quiz4_q3=2/2 quiz4_q4=2/2
+s1004,heaps,1,2,2,100.0,false,quiz5_q5=2/2
+s1004,linked lists,6,16,18,88.9,true,midterm_q2=5/5 midterm_q7=5/5 quiz2_q1=2/2 quiz2_q2=0/2 quiz2_q3=2/2 quiz2_q4=2/2
+s1004,recursion,6,9,18,50.0,true,midterm_q6=0/5 midterm_q9=3/5 quiz5_q1=2/2 quiz5_q2=0/2 quiz5_q3=2/2 quiz5_q4=2/2
+s1004,stacks and queues,5,16,16,100.0,true,midterm_q10=5/5 midterm_q3=5/5 quiz3_q1=2/2 quiz3_q2=2/2 quiz3_q3=2/2
+s1004,trees,3,11,12,91.7,true,midterm_q4=5/5 midterm_q8=4/5 quiz3_q5=2/2
+s1005,arrays,4,11,11,100.0,true,midterm_q1=5/5 quiz1_q3=2/2 quiz1_q4=2/2 quiz2_q5=2/2
+s1005,big-o,4,8,8,100.0,true,quiz1_q1=2/2 quiz1_q2=2/2 quiz1_q5=2/2 quiz4_q5=2/2
+s1005,hashing,5,13,13,100.0,true,midterm_q5=5/5 quiz4_q1=2/2 quiz4_q2=2/2 quiz4_q3=2/2 quiz4_q4=2/2
+s1005,heaps,1,2,2,100.0,false,quiz5_q5=2/2
+s1005,linked lists,6,17,18,94.4,true,midterm_q2=5/5 midterm_q7=4/5 quiz2_q1=2/2 quiz2_q2=2/2 quiz2_q3=2/2 quiz2_q4=2/2
+s1005,recursion,6,16,18,88.9,true,midterm_q6=5/5 midterm_q9=3/5 quiz5_q1=2/2 quiz5_q2=2/2 quiz5_q3=2/2 quiz5_q4=2/2
+s1005,stacks and queues,5,15,16,93.8,true,midterm_q10=4/5 midterm_q3=5/5 quiz3_q1=2/2 quiz3_q2=2/2 quiz3_q3=2/2
+s1005,trees,3,12,12,100.0,true,midterm_q4=5/5 midterm_q8=5/5 quiz3_q5=2/2
+s1006,arrays,4,11,11,100.0,true,midterm_q1=5/5 quiz1_q3=2/2 quiz1_q4=2/2 quiz2_q5=2/2
+s1006,big-o,4,8,8,100.0,true,quiz1_q1=2/2 quiz1_q2=2/2 quiz1_q5=2/2 quiz4_q5=2/2
+s1006,hashing,5,13,13,100.0,true,midterm_q5=5/5 quiz4_q1=2/2 quiz4_q2=2/2 quiz4_q3=2/2 quiz4_q4=2/2
+s1006,heaps,1,2,2,100.0,false,quiz5_q5=2/2
+s1006,linked lists,6,17,18,94.4,true,midterm_q2=5/5 midterm_q7=4/5 quiz2_q1=2/2 quiz2_q2=2/2 quiz2_q3=2/2 quiz2_q4=2/2
+s1006,recursion,6,16,18,88.9,true,midterm_q6=5/5 midterm_q9=3/5 quiz5_q1=2/2 quiz5_q2=2/2 quiz5_q3=2/2 quiz5_q4=2/2
+s1006,stacks and queues,5,16,16,100.0,true,midterm_q10=5/5 midterm_q3=5/5 quiz3_q1=2/2 quiz3_q2=2/2 quiz3_q3=2/2
+s1006,trees,3,12,12,100.0,true,midterm_q4=5/5 midterm_q8=5/5 quiz3_q5=2/2
+s1007,arrays,4,11,11,100.0,true,midterm_q1=5/5 quiz1_q3=2/2 quiz1_q4=2/2 quiz2_q5=2/2
+s1007,big-o,4,8,8,100.0,true,quiz1_q1=2/2 quiz1_q2=2/2 quiz1_q5=2/2 quiz4_q5=2/2
+s1007,hashing,5,11,13,84.6,true,midterm_q5=5/5 quiz4_q1=2/2 quiz4_q2=2/2 quiz4_q3=0/2 quiz4_q4=2/2
+s1007,heaps,1,2,2,100.0,false,quiz5_q5=2/2
+s1007,linked lists,6,16,18,88.9,true,midterm_q2=5/5 midterm_q7=5/5 quiz2_q1=2/2 quiz2_q2=2/2 quiz2_q3=2/2 quiz2_q4=0/2
+s1007,recursion,6,9,18,50.0,true,midterm_q6=0/5 midterm_q9=5/5 quiz5_q1=2/2 quiz5_q2=0/2 quiz5_q3=0/2 quiz5_q4=2/2
+s1007,stacks and queues,5,13,16,81.3,true,midterm_q10=4/5 midterm_q3=5/5 quiz3_q1=0/2 quiz3_q2=2/2 quiz3_q3=2/2
+s1007,trees,3,11,12,91.7,true,midterm_q4=5/5 midterm_q8=4/5 quiz3_q5=2/2
+s1008,arrays,4,7,11,63.6,true,midterm_q1=5/5 quiz1_q3=2/2 quiz1_q4=0/2 quiz2_q5=0/2
+s1008,big-o,4,4,8,50.0,true,quiz1_q1=2/2 quiz1_q2=0/2 quiz1_q5=2/2 quiz4_q5=0/2
+s1008,hashing,5,11,13,84.6,true,midterm_q5=5/5 quiz4_q1=2/2 quiz4_q2=0/2 quiz4_q3=2/2 quiz4_q4=2/2
+s1008,heaps,1,2,2,100.0,false,quiz5_q5=2/2
+s1008,linked lists,6,6,18,33.3,true,midterm_q2=0/5 midterm_q7=2/5 quiz2_q1=2/2 quiz2_q2=0/2 quiz2_q3=2/2 quiz2_q4=0/2
+s1008,recursion,6,15,18,83.3,true,midterm_q6=5/5 midterm_q9=4/5 quiz5_q1=2/2 quiz5_q2=0/2 quiz5_q3=2/2 quiz5_q4=2/2
+s1008,stacks and queues,5,11,16,68.8,true,midterm_q10=4/5 midterm_q3=5/5 quiz3_q1=2/2 quiz3_q2=0/2 quiz3_q3=0/2
+s1008,trees,3,5,12,41.7,true,midterm_q4=0/5 midterm_q8=5/5 quiz3_q5=0/2
+s1009,arrays,4,11,11,100.0,true,midterm_q1=5/5 quiz1_q3=2/2 quiz1_q4=2/2 quiz2_q5=2/2
+s1009,big-o,4,8,8,100.0,true,quiz1_q1=2/2 quiz1_q2=2/2 quiz1_q5=2/2 quiz4_q5=2/2
+s1009,hashing,5,13,13,100.0,true,midterm_q5=5/5 quiz4_q1=2/2 quiz4_q2=2/2 quiz4_q3=2/2 quiz4_q4=2/2
+s1009,heaps,1,2,2,100.0,false,quiz5_q5=2/2
+s1009,linked lists,6,14,18,77.8,true,midterm_q2=5/5 midterm_q7=3/5 quiz2_q1=2/2 quiz2_q2=2/2 quiz2_q3=2/2 quiz2_q4=0/2
+s1009,recursion,5,6,13,46.2,true,midterm_q6=0/5 quiz5_q1=2/2 quiz5_q2=2/2 quiz5_q3=2/2 quiz5_q4=0/2
+s1009,stacks and queues,5,16,16,100.0,true,midterm_q10=5/5 midterm_q3=5/5 quiz3_q1=2/2 quiz3_q2=2/2 quiz3_q3=2/2
+s1009,trees,3,11,12,91.7,true,midterm_q4=5/5 midterm_q8=4/5 quiz3_q5=2/2
+s1010,arrays,4,7,11,63.6,true,midterm_q1=5/5 quiz1_q3=0/2 quiz1_q4=0/2 quiz2_q5=2/2
+s1010,big-o,4,4,8,50.0,true,quiz1_q1=2/2 quiz1_q2=2/2 quiz1_q5=0/2 quiz4_q5=0/2
+s1010,hashing,5,11,13,84.6,true,midterm_q5=5/5 quiz4_q1=2/2 quiz4_q2=2/2 quiz4_q3=2/2 quiz4_q4=0/2
+s1010,heaps,1,0,2,0.0,false,quiz5_q5=0/2
+s1010,linked lists,6,3,18,16.7,true,midterm_q2=0/5 midterm_q7=1/5 quiz2_q1=2/2 quiz2_q2=0/2 quiz2_q3=0/2 quiz2_q4=0/2
+s1010,recursion,6,6,18,33.3,true,midterm_q6=0/5 midterm_q9=2/5 quiz5_q1=2/2 quiz5_q2=2/2 quiz5_q3=0/2 quiz5_q4=0/2
+s1010,stacks and queues,5,13,16,81.3,true,midterm_q10=4/5 midterm_q3=5/5 quiz3_q1=2/2 quiz3_q2=2/2 quiz3_q3=0/2
+s1010,trees,3,4,12,33.3,true,midterm_q4=0/5 midterm_q8=4/5 quiz3_q5=0/2
+s1011,arrays,4,11,11,100.0,true,midterm_q1=5/5 quiz1_q3=2/2 quiz1_q4=2/2 quiz2_q5=2/2
+s1011,big-o,4,8,8,100.0,true,quiz1_q1=2/2 quiz1_q2=2/2 quiz1_q5=2/2 quiz4_q5=2/2
+s1011,hashing,5,11,13,84.6,true,midterm_q5=5/5 quiz4_q1=0/2 quiz4_q2=2/2 quiz4_q3=2/2 quiz4_q4=2/2
+s1011,heaps,1,2,2,100.0,false,quiz5_q5=2/2
+s1011,linked lists,6,15,18,83.3,true,midterm_q2=5/5 midterm_q7=4/5 quiz2_q1=0/2 quiz2_q2=2/2 quiz2_q3=2/2 quiz2_q4=2/2
+s1011,recursion,6,11,18,61.1,true,midterm_q6=5/5 midterm_q9=2/5 quiz5_q1=0/2 quiz5_q2=2/2 quiz5_q3=0/2 quiz5_q4=2/2
+s1011,stacks and queues,5,16,16,100.0,true,midterm_q10=5/5 midterm_q3=5/5 quiz3_q1=2/2 quiz3_q2=2/2 quiz3_q3=2/2
+s1011,trees,3,10,12,83.3,true,midterm_q4=5/5 midterm_q8=3/5 quiz3_q5=2/2
+s1012,arrays,4,9,11,81.8,true,midterm_q1=5/5 quiz1_q3=0/2 quiz1_q4=2/2 quiz2_q5=2/2
+s1012,big-o,4,6,8,75.0,true,quiz1_q1=2/2 quiz1_q2=0/2 quiz1_q5=2/2 quiz4_q5=2/2
+s1012,hashing,5,13,13,100.0,true,midterm_q5=5/5 quiz4_q1=2/2 quiz4_q2=2/2 quiz4_q3=2/2 quiz4_q4=2/2
+s1012,linked lists,6,14,18,77.8,true,midterm_q2=5/5 midterm_q7=3/5 quiz2_q1=2/2 quiz2_q2=0/2 quiz2_q3=2/2 quiz2_q4=2/2
+s1012,recursion,1,0,5,0.0,false,midterm_q6=0/5
+s1012,stacks and queues,5,14,16,87.5,true,midterm_q10=5/5 midterm_q3=5/5 quiz3_q1=2/2 quiz3_q2=0/2 quiz3_q3=2/2
+s1012,trees,3,12,12,100.0,true,midterm_q4=5/5 midterm_q8=5/5 quiz3_q5=2/2
+s1013,arrays,4,11,11,100.0,true,midterm_q1=5/5 quiz1_q3=2/2 quiz1_q4=2/2 quiz2_q5=2/2
+s1013,big-o,4,8,8,100.0,true,quiz1_q1=2/2 quiz1_q2=2/2 quiz1_q5=2/2 quiz4_q5=2/2
+s1013,hashing,5,13,13,100.0,true,midterm_q5=5/5 quiz4_q1=2/2 quiz4_q2=2/2 quiz4_q3=2/2 quiz4_q4=2/2
+s1013,heaps,1,0,2,0.0,false,quiz5_q5=0/2
+s1013,linked lists,6,18,18,100.0,true,midterm_q2=5/5 midterm_q7=5/5 quiz2_q1=2/2 quiz2_q2=2/2 quiz2_q3=2/2 quiz2_q4=2/2
+s1013,recursion,6,14,18,77.8,true,midterm_q6=5/5 midterm_q9=5/5 quiz5_q1=2/2 quiz5_q2=2/2 quiz5_q3=0/2 quiz5_q4=0/2
+s1013,stacks and queues,5,15,16,93.8,true,midterm_q10=4/5 midterm_q3=5/5 quiz3_q1=2/2 quiz3_q2=2/2 quiz3_q3=2/2
+s1013,trees,3,12,12,100.0,true,midterm_q4=5/5 midterm_q8=5/5 quiz3_q5=2/2
+s1014,arrays,4,11,11,100.0,true,midterm_q1=5/5 quiz1_q3=2/2 quiz1_q4=2/2 quiz2_q5=2/2
+s1014,big-o,4,6,8,75.0,true,quiz1_q1=2/2 quiz1_q2=2/2 quiz1_q5=2/2 quiz4_q5=0/2
+s1014,hashing,5,13,13,100.0,true,midterm_q5=5/5 quiz4_q1=2/2 quiz4_q2=2/2 quiz4_q3=2/2 quiz4_q4=2/2
+s1014,heaps,1,2,2,100.0,false,quiz5_q5=2/2
+s1014,linked lists,6,14,18,77.8,true,midterm_q2=5/5 midterm_q7=5/5 quiz2_q1=0/2 quiz2_q2=0/2 quiz2_q3=2/2 quiz2_q4=2/2
+s1014,recursion,6,9,18,50.0,true,midterm_q6=0/5 midterm_q9=5/5 quiz5_q1=2/2 quiz5_q2=2/2 quiz5_q3=0/2 quiz5_q4=0/2
+s1014,stacks and queues,5,15,16,93.8,true,midterm_q10=4/5 midterm_q3=5/5 quiz3_q1=2/2 quiz3_q2=2/2 quiz3_q3=2/2
+s1014,trees,3,11,12,91.7,true,midterm_q4=5/5 midterm_q8=4/5 quiz3_q5=2/2
+s1015,arrays,4,9,11,81.8,true,midterm_q1=5/5 quiz1_q3=2/2 quiz1_q4=0/2 quiz2_q5=2/2
+s1015,big-o,4,6,8,75.0,true,quiz1_q1=2/2 quiz1_q2=2/2 quiz1_q5=2/2 quiz4_q5=0/2
+s1015,hashing,5,13,13,100.0,true,midterm_q5=5/5 quiz4_q1=2/2 quiz4_q2=2/2 quiz4_q3=2/2 quiz4_q4=2/2
+s1015,heaps,1,2,2,100.0,false,quiz5_q5=2/2
+s1015,linked lists,6,11,18,61.1,true,midterm_q2=0/5 midterm_q7=5/5 quiz2_q1=2/2 quiz2_q2=0/2 quiz2_q3=2/2 quiz2_q4=2/2
+s1015,recursion,6,17,18,94.4,true,midterm_q6=5/5 midterm_q9=4/5 quiz5_q1=2/2 quiz5_q2=2/2 quiz5_q3=2/2 quiz5_q4=2/2
+s1015,stacks and queues,5,13,16,81.3,true,midterm_q10=4/5 midterm_q3=5/5 quiz3_q1=0/2 quiz3_q2=2/2 quiz3_q3=2/2
+s1015,trees,3,11,12,91.7,true,midterm_q4=5/5 midterm_q8=4/5 quiz3_q5=2/2
+s1016,arrays,4,9,11,81.8,true,midterm_q1=5/5 quiz1_q3=0/2 quiz1_q4=2/2 quiz2_q5=2/2
+s1016,big-o,4,8,8,100.0,true,quiz1_q1=2/2 quiz1_q2=2/2 quiz1_q5=2/2 quiz4_q5=2/2
+s1016,hashing,5,9,13,69.2,true,midterm_q5=5/5 quiz4_q1=0/2 quiz4_q2=2/2 quiz4_q3=2/2 quiz4_q4=0/2
+s1016,heaps,1,2,2,100.0,false,quiz5_q5=2/2
+s1016,linked lists,6,18,18,100.0,true,midterm_q2=5/5 midterm_q7=5/5 quiz2_q1=2/2 quiz2_q2=2/2 quiz2_q3=2/2 quiz2_q4=2/2
+s1016,recursion,6,14,18,77.8,true,midterm_q6=5/5 midterm_q9=3/5 quiz5_q1=2/2 quiz5_q2=2/2 quiz5_q3=0/2 quiz5_q4=2/2
+s1016,stacks and queues,5,13,16,81.3,true,midterm_q10=4/5 midterm_q3=5/5 quiz3_q1=2/2 quiz3_q2=0/2 quiz3_q3=2/2
+s1016,trees,3,12,12,100.0,true,midterm_q4=5/5 midterm_q8=5/5 quiz3_q5=2/2
+s1017,arrays,4,2,11,18.2,true,midterm_q1=0/5 quiz1_q3=2/2 quiz1_q4=0/2 quiz2_q5=0/2
+s1017,big-o,4,6,8,75.0,true,quiz1_q1=2/2 quiz1_q2=2/2 quiz1_q5=2/2 quiz4_q5=0/2
+s1017,hashing,5,4,13,30.8,true,midterm_q5=0/5 quiz4_q1=2/2 quiz4_q2=0/2 quiz4_q3=2/2 quiz4_q4=0/2
+s1017,heaps,1,0,2,0.0,false,quiz5_q5=0/2
+s1017,linked lists,6,14,18,77.8,true,midterm_q2=5/5 midterm_q7=3/5 quiz2_q1=0/2 quiz2_q2=2/2 quiz2_q3=2/2 quiz2_q4=2/2
+s1017,recursion,6,10,18,55.6,true,midterm_q6=5/5 midterm_q9=3/5 quiz5_q1=2/2 quiz5_q2=0/2 quiz5_q3=0/2 quiz5_q4=0/2
+s1017,stacks and queues,5,8,16,50.0,true,midterm_q10=4/5 midterm_q3=0/5 quiz3_q1=0/2 quiz3_q2=2/2 quiz3_q3=2/2
+s1017,trees,3,5,12,41.7,true,midterm_q4=0/5 midterm_q8=3/5 quiz3_q5=2/2
+s1018,arrays,4,6,11,54.5,true,midterm_q1=0/5 quiz1_q3=2/2 quiz1_q4=2/2 quiz2_q5=2/2
+s1018,big-o,4,6,8,75.0,true,quiz1_q1=2/2 quiz1_q2=2/2 quiz1_q5=2/2 quiz4_q5=0/2
+s1018,hashing,5,2,13,15.4,true,midterm_q5=0/5 quiz4_q1=0/2 quiz4_q2=0/2 quiz4_q3=0/2 quiz4_q4=2/2
+s1018,heaps,1,2,2,100.0,false,quiz5_q5=2/2
+s1018,linked lists,6,16,18,88.9,true,midterm_q2=5/5 midterm_q7=5/5 quiz2_q1=2/2 quiz2_q2=2/2 quiz2_q3=0/2 quiz2_q4=2/2
+s1018,recursion,6,2,18,11.1,true,midterm_q6=0/5 midterm_q9=0/5 quiz5_q1=0/2 quiz5_q2=0/2 quiz5_q3=0/2 quiz5_q4=2/2
+s1018,stacks and queues,5,3,16,18.8,true,midterm_q10=1/5 midterm_q3=0/5 quiz3_q1=2/2 quiz3_q2=0/2 quiz3_q3=0/2
+s1018,trees,3,6,12,50.0,true,midterm_q4=0/5 midterm_q8=4/5 quiz3_q5=2/2
+s1019,arrays,4,9,11,81.8,true,midterm_q1=5/5 quiz1_q3=2/2 quiz1_q4=2/2 quiz2_q5=0/2
+s1019,big-o,4,8,8,100.0,true,quiz1_q1=2/2 quiz1_q2=2/2 quiz1_q5=2/2 quiz4_q5=2/2
+s1019,hashing,5,13,13,100.0,true,midterm_q5=5/5 quiz4_q1=2/2 quiz4_q2=2/2 quiz4_q3=2/2 quiz4_q4=2/2
+s1019,heaps,1,2,2,100.0,false,quiz5_q5=2/2
+s1019,linked lists,6,17,18,94.4,true,midterm_q2=5/5 midterm_q7=4/5 quiz2_q1=2/2 quiz2_q2=2/2 quiz2_q3=2/2 quiz2_q4=2/2
+s1019,recursion,6,9,18,50.0,true,midterm_q6=5/5 midterm_q9=2/5 quiz5_q1=0/2 quiz5_q2=0/2 quiz5_q3=0/2 quiz5_q4=2/2
+s1019,stacks and queues,5,16,16,100.0,true,midterm_q10=5/5 midterm_q3=5/5 quiz3_q1=2/2 quiz3_q2=2/2 quiz3_q3=2/2
+s1019,trees,3,11,12,91.7,true,midterm_q4=5/5 midterm_q8=4/5 quiz3_q5=2/2
+s1020,arrays,4,11,11,100.0,true,midterm_q1=5/5 quiz1_q3=2/2 quiz1_q4=2/2 quiz2_q5=2/2
+s1020,big-o,4,8,8,100.0,true,quiz1_q1=2/2 quiz1_q2=2/2 quiz1_q5=2/2 quiz4_q5=2/2
+s1020,hashing,5,8,13,61.5,true,midterm_q5=0/5 quiz4_q1=2/2 quiz4_q2=2/2 quiz4_q3=2/2 quiz4_q4=2/2
+s1020,heaps,1,2,2,100.0,false,quiz5_q5=2/2
+s1020,linked lists,6,16,18,88.9,true,midterm_q2=5/5 midterm_q7=5/5 quiz2_q1=2/2 quiz2_q2=2/2 quiz2_q3=0/2 quiz2_q4=2/2
+s1020,recursion,6,9,18,50.0,true,midterm_q6=0/5 midterm_q9=3/5 quiz5_q1=2/2 quiz5_q2=0/2 quiz5_q3=2/2 quiz5_q4=2/2
+s1020,stacks and queues,5,14,16,87.5,true,midterm_q10=3/5 midterm_q3=5/5 quiz3_q1=2/2 quiz3_q2=2/2 quiz3_q3=2/2
+s1020,trees,3,12,12,100.0,true,midterm_q4=5/5 midterm_q8=5/5 quiz3_q5=2/2
+s1021,arrays,4,9,11,81.8,true,midterm_q1=5/5 quiz1_q3=2/2 quiz1_q4=2/2 quiz2_q5=0/2
+s1021,big-o,4,6,8,75.0,true,quiz1_q1=0/2 quiz1_q2=2/2 quiz1_q5=2/2 quiz4_q5=2/2
+s1021,hashing,5,4,13,30.8,true,midterm_q5=0/5 quiz4_q1=0/2 quiz4_q2=2/2 quiz4_q3=0/2 quiz4_q4=2/2
+s1021,heaps,1,2,2,100.0,false,quiz5_q5=2/2
+s1021,linked lists,6,9,18,50.0,true,midterm_q2=5/5 midterm_q7=2/5 quiz2_q1=0/2 quiz2_q2=0/2 quiz2_q3=2/2 quiz2_q4=0/2
+s1021,recursion,6,5,18,27.8,true,midterm_q6=0/5 midterm_q9=1/5 quiz5_q1=0/2 quiz5_q2=0/2 quiz5_q3=2/2 quiz5_q4=2/2
+s1021,stacks and queues,5,6,16,37.5,true,midterm_q10=4/5 midterm_q3=0/5 quiz3_q1=0/2 quiz3_q2=2/2 quiz3_q3=0/2
+s1021,trees,3,11,12,91.7,true,midterm_q4=5/5 midterm_q8=4/5 quiz3_q5=2/2
+s1022,arrays,4,11,11,100.0,true,midterm_q1=5/5 quiz1_q3=2/2 quiz1_q4=2/2 quiz2_q5=2/2
+s1022,big-o,4,8,8,100.0,true,quiz1_q1=2/2 quiz1_q2=2/2 quiz1_q5=2/2 quiz4_q5=2/2
+s1022,hashing,5,11,13,84.6,true,midterm_q5=5/5 quiz4_q1=2/2 quiz4_q2=0/2 quiz4_q3=2/2 quiz4_q4=2/2
+s1022,heaps,1,0,2,0.0,false,quiz5_q5=0/2
+s1022,linked lists,6,14,18,77.8,true,midterm_q2=5/5 midterm_q7=3/5 quiz2_q1=2/2 quiz2_q2=2/2 quiz2_q3=0/2 quiz2_q4=2/2
+s1022,recursion,6,13,18,72.2,true,midterm_q6=5/5 midterm_q9=4/5 quiz5_q1=0/2 quiz5_q2=2/2 quiz5_q3=0/2 quiz5_q4=2/2
+s1022,stacks and queues,5,11,16,68.8,true,midterm_q10=4/5 midterm_q3=5/5 quiz3_q1=0/2 quiz3_q2=2/2 quiz3_q3=0/2
+s1022,trees,3,6,12,50.0,true,midterm_q4=0/5 midterm_q8=4/5 quiz3_q5=2/2
+s1023,arrays,4,11,11,100.0,true,midterm_q1=5/5 quiz1_q3=2/2 quiz1_q4=2/2 quiz2_q5=2/2
+s1023,big-o,4,6,8,75.0,true,quiz1_q1=2/2 quiz1_q2=0/2 quiz1_q5=2/2 quiz4_q5=2/2
+s1023,hashing,5,13,13,100.0,true,midterm_q5=5/5 quiz4_q1=2/2 quiz4_q2=2/2 quiz4_q3=2/2 quiz4_q4=2/2
+s1023,heaps,1,2,2,100.0,false,quiz5_q5=2/2
+s1023,linked lists,6,16,18,88.9,true,midterm_q2=5/5 midterm_q7=5/5 quiz2_q1=2/2 quiz2_q2=2/2 quiz2_q3=0/2 quiz2_q4=2/2
+s1023,recursion,6,5,18,27.8,true,midterm_q6=0/5 midterm_q9=1/5 quiz5_q1=0/2 quiz5_q2=2/2 quiz5_q3=2/2 quiz5_q4=0/2
+s1023,stacks and queues,5,8,16,50.0,true,midterm_q10=4/5 midterm_q3=0/5 quiz3_q1=0/2 quiz3_q2=2/2 quiz3_q3=2/2
+s1023,trees,3,10,12,83.3,true,midterm_q4=5/5 midterm_q8=5/5 quiz3_q5=0/2
+s1024,arrays,4,2,11,18.2,true,midterm_q1=0/5 quiz1_q3=2/2 quiz1_q4=0/2 quiz2_q5=0/2
+s1024,big-o,4,4,8,50.0,true,quiz1_q1=2/2 quiz1_q2=2/2 quiz1_q5=0/2 quiz4_q5=0/2
+s1024,hashing,5,9,13,69.2,true,midterm_q5=5/5 quiz4_q1=0/2 quiz4_q2=2/2 quiz4_q3=0/2 quiz4_q4=2/2
+s1024,heaps,1,2,2,100.0,false,quiz5_q5=2/2
+s1024,linked lists,6,18,18,100.0,true,midterm_q2=5/5 midterm_q7=5/5 quiz2_q1=2/2 quiz2_q2=2/2 quiz2_q3=2/2 quiz2_q4=2/2
+s1024,recursion,6,7,18,38.9,true,midterm_q6=0/5 midterm_q9=3/5 quiz5_q1=0/2 quiz5_q2=0/2 quiz5_q3=2/2 quiz5_q4=2/2
+s1024,stacks and queues,5,14,16,87.5,true,midterm_q10=3/5 midterm_q3=5/5 quiz3_q1=2/2 quiz3_q2=2/2 quiz3_q3=2/2
+s1024,trees,3,11,12,91.7,true,midterm_q4=5/5 midterm_q8=4/5 quiz3_q5=2/2
+s1025,arrays,4,2,11,18.2,true,midterm_q1=0/5 quiz1_q3=2/2 quiz1_q4=0/2 quiz2_q5=0/2
+s1025,big-o,4,8,8,100.0,true,quiz1_q1=2/2 quiz1_q2=2/2 quiz1_q5=2/2 quiz4_q5=2/2
+s1025,hashing,5,4,13,30.8,true,midterm_q5=0/5 quiz4_q1=2/2 quiz4_q2=0/2 quiz4_q3=2/2 quiz4_q4=0/2
+s1025,heaps,1,2,2,100.0,false,quiz5_q5=2/2
+s1025,linked lists,6,9,18,50.0,true,midterm_q2=0/5 midterm_q7=3/5 quiz2_q1=2/2 quiz2_q2=2/2 quiz2_q3=0/2 quiz2_q4=2/2
+s1025,recursion,6,13,18,72.2,true,midterm_q6=5/5 midterm_q9=2/5 quiz5_q1=2/2 quiz5_q2=2/2 quiz5_q3=0/2 quiz5_q4=2/2
+s1025,stacks and queues,5,14,16,87.5,true,midterm_q10=3/5 midterm_q3=5/5 quiz3_q1=2/2 quiz3_q2=2/2 quiz3_q3=2/2
+s1025,trees,3,7,12,58.3,true,midterm_q4=5/5 midterm_q8=0/5 quiz3_q5=2/2
+s1026,arrays,3,9,9,100.0,true,midterm_q1=5/5 quiz1_q3=2/2 quiz1_q4=2/2
+s1026,big-o,4,8,8,100.0,true,quiz1_q1=2/2 quiz1_q2=2/2 quiz1_q5=2/2 quiz4_q5=2/2
+s1026,hashing,5,13,13,100.0,true,midterm_q5=5/5 quiz4_q1=2/2 quiz4_q2=2/2 quiz4_q3=2/2 quiz4_q4=2/2
+s1026,heaps,1,2,2,100.0,false,quiz5_q5=2/2
+s1026,linked lists,2,10,10,100.0,false,midterm_q2=5/5 midterm_q7=5/5
+s1026,recursion,6,12,18,66.7,true,midterm_q6=5/5 midterm_q9=3/5 quiz5_q1=0/2 quiz5_q2=2/2 quiz5_q3=2/2 quiz5_q4=0/2
+s1026,stacks and queues,5,16,16,100.0,true,midterm_q10=5/5 midterm_q3=5/5 quiz3_q1=2/2 quiz3_q2=2/2 quiz3_q3=2/2
+s1026,trees,3,11,12,91.7,true,midterm_q4=5/5 midterm_q8=4/5 quiz3_q5=2/2
+s1027,arrays,4,9,11,81.8,true,midterm_q1=5/5 quiz1_q3=2/2 quiz1_q4=2/2 quiz2_q5=0/2
+s1027,big-o,4,4,8,50.0,true,quiz1_q1=2/2 quiz1_q2=0/2 quiz1_q5=0/2 quiz4_q5=2/2
+s1027,hashing,5,13,13,100.0,true,midterm_q5=5/5 quiz4_q1=2/2 quiz4_q2=2/2 quiz4_q3=2/2 quiz4_q4=2/2
+s1027,heaps,1,2,2,100.0,false,quiz5_q5=2/2
+s1027,linked lists,6,11,18,61.1,true,midterm_q2=0/5 midterm_q7=5/5 quiz2_q1=2/2 quiz2_q2=2/2 quiz2_q3=2/2 quiz2_q4=0/2
+s1027,recursion,5,6,13,46.2,true,midterm_q6=0/5 quiz5_q1=2/2 quiz5_q2=2/2 quiz5_q3=2/2 quiz5_q4=0/2
+s1027,stacks and queues,5,6,16,37.5,true,midterm_q10=4/5 midterm_q3=0/5 quiz3_q1=2/2 quiz3_q2=0/2 quiz3_q3=0/2
+s1027,trees,3,6,12,50.0,true,midterm_q4=5/5 midterm_q8=1/5 quiz3_q5=0/2
+s1028,arrays,4,4,11,36.4,true,midterm_q1=0/5 quiz1_q3=2/2 quiz1_q4=0/2 quiz2_q5=2/2
+s1028,big-o,4,4,8,50.0,true,quiz1_q1=2/2 quiz1_q2=2/2 quiz1_q5=0/2 quiz4_q5=0/2
+s1028,hashing,5,7,13,53.8,true,midterm_q5=5/5 quiz4_q1=0/2 quiz4_q2=0/2 quiz4_q3=0/2 quiz4_q4=2/2
+s1028,heaps,1,0,2,0.0,false,quiz5_q5=0/2
+s1028,linked lists,6,11,18,61.1,true,midterm_q2=5/5 midterm_q7=2/5 quiz2_q1=2/2 quiz2_q2=2/2 quiz2_q3=0/2 quiz2_q4=0/2
+s1028,recursion,5,7,13,53.8,true,midterm_q6=5/5 quiz5_q1=0/2 quiz5_q2=0/2 quiz5_q3=0/2 quiz5_q4=2/2
+s1028,stacks and queues,5,9,16,56.3,true,midterm_q10=5/5 midterm_q3=0/5 quiz3_q1=2/2 quiz3_q2=0/2 quiz3_q3=2/2
+s1028,trees,3,8,12,66.7,true,midterm_q4=5/5 midterm_q8=1/5 quiz3_q5=2/2
+s1029,arrays,4,7,11,63.6,true,midterm_q1=5/5 quiz1_q3=2/2 quiz1_q4=0/2 quiz2_q5=0/2
+s1029,big-o,4,6,8,75.0,true,quiz1_q1=2/2 quiz1_q2=2/2 quiz1_q5=0/2 quiz4_q5=2/2
+s1029,hashing,5,11,13,84.6,true,midterm_q5=5/5 quiz4_q1=2/2 quiz4_q2=0/2 quiz4_q3=2/2 quiz4_q4=2/2
+s1029,heaps,1,0,2,0.0,false,quiz5_q5=0/2
+s1029,linked lists,6,14,18,77.8,true,midterm_q2=5/5 midterm_q7=5/5 quiz2_q1=0/2 quiz2_q2=2/2 quiz2_q3=0/2 quiz2_q4=2/2
+s1029,recursion,6,15,18,83.3,true,midterm_q6=5/5 midterm_q9=4/5 quiz5_q1=2/2 quiz5_q2=2/2 quiz5_q3=0/2 quiz5_q4=2/2
+s1029,stacks and queues,5,12,16,75.0,true,midterm_q10=3/5 midterm_q3=5/5 quiz3_q1=0/2 quiz3_q2=2/2 quiz3_q3=2/2
+s1029,trees,3,5,12,41.7,true,midterm_q4=0/5 midterm_q8=3/5 quiz3_q5=2/2
+s1030,arrays,4,9,11,81.8,true,midterm_q1=5/5 quiz1_q3=2/2 quiz1_q4=2/2 quiz2_q5=0/2
+s1030,big-o,4,8,8,100.0,true,quiz1_q1=2/2 quiz1_q2=2/2 quiz1_q5=2/2 quiz4_q5=2/2
+s1030,hashing,5,13,13,100.0,true,midterm_q5=5/5 quiz4_q1=2/2 quiz4_q2=2/2 quiz4_q3=2/2 quiz4_q4=2/2
+s1030,heaps,1,2,2,100.0,false,quiz5_q5=2/2
+s1030,linked lists,6,11,18,61.1,true,midterm_q2=0/5 midterm_q7=5/5 quiz2_q1=2/2 quiz2_q2=2/2 quiz2_q3=0/2 quiz2_q4=2/2
+s1030,recursion,6,9,18,50.0,true,midterm_q6=0/5 midterm_q9=3/5 quiz5_q1=2/2 quiz5_q2=0/2 quiz5_q3=2/2 quiz5_q4=2/2
+s1030,stacks and queues,5,14,16,87.5,true,midterm_q10=3/5 midterm_q3=5/5 quiz3_q1=2/2 quiz3_q2=2/2 quiz3_q3=2/2
+s1030,trees,3,7,12,58.3,true,midterm_q4=0/5 midterm_q8=5/5 quiz3_q5=2/2
+s1031,arrays,4,11,11,100.0,true,midterm_q1=5/5 quiz1_q3=2/2 quiz1_q4=2/2 quiz2_q5=2/2
+s1031,big-o,4,8,8,100.0,true,quiz1_q1=2/2 quiz1_q2=2/2 quiz1_q5=2/2 quiz4_q5=2/2
+s1031,hashing,5,13,13,100.0,true,midterm_q5=5/5 quiz4_q1=2/2 quiz4_q2=2/2 quiz4_q3=2/2 quiz4_q4=2/2
+s1031,heaps,1,2,2,100.0,false,quiz5_q5=2/2
+s1031,linked lists,6,18,18,100.0,true,midterm_q2=5/5 midterm_q7=5/5 quiz2_q1=2/2 quiz2_q2=2/2 quiz2_q3=2/2 quiz2_q4=2/2
+s1031,recursion,6,14,18,77.8,true,midterm_q6=5/5 midterm_q9=3/5 quiz5_q1=2/2 quiz5_q2=2/2 quiz5_q3=0/2 quiz5_q4=2/2
+s1031,stacks and queues,5,16,16,100.0,true,midterm_q10=5/5 midterm_q3=5/5 quiz3_q1=2/2 quiz3_q2=2/2 quiz3_q3=2/2
+s1031,trees,3,11,12,91.7,true,midterm_q4=5/5 midterm_q8=4/5 quiz3_q5=2/2
+s1032,arrays,4,11,11,100.0,true,midterm_q1=5/5 quiz1_q3=2/2 quiz1_q4=2/2 quiz2_q5=2/2
+s1032,big-o,4,8,8,100.0,true,quiz1_q1=2/2 quiz1_q2=2/2 quiz1_q5=2/2 quiz4_q5=2/2
+s1032,hashing,5,13,13,100.0,true,midterm_q5=5/5 quiz4_q1=2/2 quiz4_q2=2/2 quiz4_q3=2/2 quiz4_q4=2/2
+s1032,heaps,1,2,2,100.0,false,quiz5_q5=2/2
+s1032,linked lists,6,14,18,77.8,true,midterm_q2=5/5 midterm_q7=5/5 quiz2_q1=2/2 quiz2_q2=0/2 quiz2_q3=0/2 quiz2_q4=2/2
+s1032,recursion,6,7,18,38.9,true,midterm_q6=0/5 midterm_q9=1/5 quiz5_q1=2/2 quiz5_q2=2/2 quiz5_q3=2/2 quiz5_q4=0/2
+s1032,stacks and queues,5,16,16,100.0,true,midterm_q10=5/5 midterm_q3=5/5 quiz3_q1=2/2 quiz3_q2=2/2 quiz3_q3=2/2
+s1032,trees,3,12,12,100.0,true,midterm_q4=5/5 midterm_q8=5/5 quiz3_q5=2/2
+s1033,arrays,4,11,11,100.0,true,midterm_q1=5/5 quiz1_q3=2/2 quiz1_q4=2/2 quiz2_q5=2/2
+s1033,big-o,4,8,8,100.0,true,quiz1_q1=2/2 quiz1_q2=2/2 quiz1_q5=2/2 quiz4_q5=2/2
+s1033,hashing,5,4,13,30.8,true,midterm_q5=0/5 quiz4_q1=0/2 quiz4_q2=0/2 quiz4_q3=2/2 quiz4_q4=2/2
+s1033,heaps,1,2,2,100.0,false,quiz5_q5=2/2
+s1033,linked lists,6,14,18,77.8,true,midterm_q2=5/5 midterm_q7=3/5 quiz2_q1=2/2 quiz2_q2=2/2 quiz2_q3=0/2 quiz2_q4=2/2
+s1033,recursion,6,14,18,77.8,true,midterm_q6=5/5 midterm_q9=1/5 quiz5_q1=2/2 quiz5_q2=2/2 quiz5_q3=2/2 quiz5_q4=2/2
+s1033,stacks and queues,2,9,10,90.0,false,midterm_q10=4/5 midterm_q3=5/5
+s1033,trees,2,8,10,80.0,false,midterm_q4=5/5 midterm_q8=3/5
+s1034,arrays,4,7,11,63.6,true,midterm_q1=5/5 quiz1_q3=2/2 quiz1_q4=0/2 quiz2_q5=0/2
+s1034,big-o,4,6,8,75.0,true,quiz1_q1=0/2 quiz1_q2=2/2 quiz1_q5=2/2 quiz4_q5=2/2
+s1034,hashing,5,8,13,61.5,true,midterm_q5=0/5 quiz4_q1=2/2 quiz4_q2=2/2 quiz4_q3=2/2 quiz4_q4=2/2
+s1034,heaps,1,2,2,100.0,false,quiz5_q5=2/2
+s1034,linked lists,6,13,18,72.2,true,midterm_q2=5/5 midterm_q7=4/5 quiz2_q1=0/2 quiz2_q2=2/2 quiz2_q3=2/2 quiz2_q4=0/2
+s1034,recursion,6,13,18,72.2,true,midterm_q6=5/5 midterm_q9=4/5 quiz5_q1=0/2 quiz5_q2=0/2 quiz5_q3=2/2 quiz5_q4=2/2
+s1034,stacks and queues,5,16,16,100.0,true,midterm_q10=5/5 midterm_q3=5/5 quiz3_q1=2/2 quiz3_q2=2/2 quiz3_q3=2/2
+s1034,trees,3,8,12,66.7,true,midterm_q4=5/5 midterm_q8=1/5 quiz3_q5=2/2
+s1035,arrays,4,11,11,100.0,true,midterm_q1=5/5 quiz1_q3=2/2 quiz1_q4=2/2 quiz2_q5=2/2
+s1035,big-o,4,4,8,50.0,true,quiz1_q1=0/2 quiz1_q2=2/2 quiz1_q5=0/2 quiz4_q5=2/2
+s1035,hashing,5,13,13,100.0,true,midterm_q5=5/5 quiz4_q1=2/2 quiz4_q2=2/2 quiz4_q3=2/2 quiz4_q4=2/2
+s1035,heaps,1,2,2,100.0,false,quiz5_q5=2/2
+s1035,linked lists,6,18,18,100.0,true,midterm_q2=5/5 midterm_q7=5/5 quiz2_q1=2/2 quiz2_q2=2/2 quiz2_q3=2/2 quiz2_q4=2/2
+s1035,recursion,6,9,18,50.0,true,midterm_q6=0/5 midterm_q9=5/5 quiz5_q1=0/2 quiz5_q2=2/2 quiz5_q3=2/2 quiz5_q4=0/2
+s1035,stacks and queues,5,16,16,100.0,true,midterm_q10=5/5 midterm_q3=5/5 quiz3_q1=2/2 quiz3_q2=2/2 quiz3_q3=2/2
+s1035,trees,3,12,12,100.0,true,midterm_q4=5/5 midterm_q8=5/5 quiz3_q5=2/2
+s1036,arrays,4,11,11,100.0,true,midterm_q1=5/5 quiz1_q3=2/2 quiz1_q4=2/2 quiz2_q5=2/2
+s1036,big-o,4,4,8,50.0,true,quiz1_q1=2/2 quiz1_q2=0/2 quiz1_q5=0/2 quiz4_q5=2/2
+s1036,hashing,5,11,13,84.6,true,midterm_q5=5/5 quiz4_q1=2/2 quiz4_q2=2/2 quiz4_q3=2/2 quiz4_q4=0/2
+s1036,heaps,1,2,2,100.0,false,quiz5_q5=2/2
+s1036,linked lists,6,17,18,94.4,true,midterm_q2=5/5 midterm_q7=4/5 quiz2_q1=2/2 quiz2_q2=2/2 quiz2_q3=2/2 quiz2_q4=2/2
+s1036,recursion,6,12,18,66.7,true,midterm_q6=5/5 midterm_q9=3/5 quiz5_q1=0/2 quiz5_q2=0/2 quiz5_q3=2/2 quiz5_q4=2/2
+s1036,stacks and queues,5,10,16,62.5,true,midterm_q10=3/5 midterm_q3=5/5 quiz3_q1=0/2 quiz3_q2=2/2 quiz3_q3=0/2
+s1036,trees,3,7,12,58.3,true,midterm_q4=0/5 midterm_q8=5/5 quiz3_q5=2/2
+s1037,arrays,4,11,11,100.0,true,midterm_q1=5/5 quiz1_q3=2/2 quiz1_q4=2/2 quiz2_q5=2/2
+s1037,big-o,4,8,8,100.0,true,quiz1_q1=2/2 quiz1_q2=2/2 quiz1_q5=2/2 quiz4_q5=2/2
+s1037,hashing,5,13,13,100.0,true,midterm_q5=5/5 quiz4_q1=2/2 quiz4_q2=2/2 quiz4_q3=2/2 quiz4_q4=2/2
+s1037,heaps,1,2,2,100.0,false,quiz5_q5=2/2
+s1037,linked lists,6,18,18,100.0,true,midterm_q2=5/5 midterm_q7=5/5 quiz2_q1=2/2 quiz2_q2=2/2 quiz2_q3=2/2 quiz2_q4=2/2
+s1037,recursion,6,13,18,72.2,true,midterm_q6=5/5 midterm_q9=2/5 quiz5_q1=0/2 quiz5_q2=2/2 quiz5_q3=2/2 quiz5_q4=2/2
+s1037,stacks and queues,5,14,16,87.5,true,midterm_q10=5/5 midterm_q3=5/5 quiz3_q1=0/2 quiz3_q2=2/2 quiz3_q3=2/2
+s1037,trees,3,11,12,91.7,true,midterm_q4=5/5 midterm_q8=4/5 quiz3_q5=2/2
+s1038,arrays,4,9,11,81.8,true,midterm_q1=5/5 quiz1_q3=2/2 quiz1_q4=0/2 quiz2_q5=2/2
+s1038,big-o,4,6,8,75.0,true,quiz1_q1=2/2 quiz1_q2=2/2 quiz1_q5=0/2 quiz4_q5=2/2
+s1038,hashing,5,9,13,69.2,true,midterm_q5=5/5 quiz4_q1=2/2 quiz4_q2=0/2 quiz4_q3=0/2 quiz4_q4=2/2
+s1038,heaps,1,0,2,0.0,false,quiz5_q5=0/2
+s1038,linked lists,6,14,18,77.8,true,midterm_q2=5/5 midterm_q7=3/5 quiz2_q1=2/2 quiz2_q2=0/2 quiz2_q3=2/2 quiz2_q4=2/2
+s1038,recursion,6,12,18,66.7,true,midterm_q6=5/5 midterm_q9=3/5 quiz5_q1=0/2 quiz5_q2=2/2 quiz5_q3=2/2 quiz5_q4=0/2
+s1038,stacks and queues,5,4,16,25.0,true,midterm_q10=2/5 midterm_q3=0/5 quiz3_q1=0/2 quiz3_q2=2/2 quiz3_q3=0/2
+s1038,trees,3,7,12,58.3,true,midterm_q4=5/5 midterm_q8=0/5 quiz3_q5=2/2
+s1039,arrays,3,2,9,22.2,true,midterm_q1=0/5 quiz1_q3=2/2 quiz1_q4=0/2
+s1039,big-o,4,2,8,25.0,true,quiz1_q1=0/2 quiz1_q2=0/2 quiz1_q5=0/2 quiz4_q5=2/2
+s1039,hashing,5,13,13,100.0,true,midterm_q5=5/5 quiz4_q1=2/2 quiz4_q2=2/2 quiz4_q3=2/2 quiz4_q4=2/2
+s1039,heaps,1,2,2,100.0,false,quiz5_q5=2/2
+s1039,linked lists,2,2,10,20.0,false,midterm_q2=0/5 midterm_q7=2/5
+s1039,recursion,6,11,18,61.1,true,midterm_q6=5/5 midterm_q9=2/5 quiz5_q1=0/2 quiz5_q2=2/2 quiz5_q3=0/2 quiz5_q4=2/2
+s1039,stacks and queues,5,13,16,81.3,true,midterm_q10=4/5 midterm_q3=5/5 quiz3_q1=2/2 quiz3_q2=0/2 quiz3_q3=2/2
+s1039,trees,3,10,12,83.3,true,midterm_q4=5/5 midterm_q8=3/5 quiz3_q5=2/2
+s1040,arrays,4,9,11,81.8,true,midterm_q1=5/5 quiz1_q3=0/2 quiz1_q4=2/2 quiz2_q5=2/2
+s1040,big-o,4,8,8,100.0,true,quiz1_q1=2/2 quiz1_q2=2/2 quiz1_q5=2/2 quiz4_q5=2/2
+s1040,hashing,5,13,13,100.0,true,midterm_q5=5/5 quiz4_q1=2/2 quiz4_q2=2/2 quiz4_q3=2/2 quiz4_q4=2/2
+s1040,heaps,1,0,2,0.0,false,quiz5_q5=0/2
+s1040,linked lists,6,18,18,100.0,true,midterm_q2=5/5 midterm_q7=5/5 quiz2_q1=2/2 quiz2_q2=2/2 quiz2_q3=2/2 quiz2_q4=2/2
+s1040,recursion,6,14,18,77.8,true,midterm_q6=5/5 midterm_q9=1/5 quiz5_q1=2/2 quiz5_q2=2/2 quiz5_q3=2/2 quiz5_q4=2/2
+s1040,stacks and queues,5,8,16,50.0,true,midterm_q10=4/5 midterm_q3=0/5 quiz3_q1=2/2 quiz3_q2=0/2 quiz3_q3=2/2
+s1040,trees,3,12,12,100.0,true,midterm_q4=5/5 midterm_q8=5/5 quiz3_q5=2/2
+s1041,arrays,4,9,11,81.8,true,midterm_q1=5/5 quiz1_q3=2/2 quiz1_q4=2/2 quiz2_q5=0/2
+s1041,big-o,4,6,8,75.0,true,quiz1_q1=2/2 quiz1_q2=0/2 quiz1_q5=2/2 quiz4_q5=2/2
+s1041,hashing,5,4,13,30.8,true,midterm_q5=0/5 quiz4_q1=0/2 quiz4_q2=2/2 quiz4_q3=2/2 quiz4_q4=0/2
+s1041,heaps,1,2,2,100.0,false,quiz5_q5=2/2
+s1041,linked lists,6,17,18,94.4,true,midterm_q2=5/5 midterm_q7=4/5 quiz2_q1=2/2 quiz2_q2=2/2 quiz2_q3=2/2 quiz2_q4=2/2
+s1041,recursion,6,6,18,33.3,true,midterm_q6=0/5 midterm_q9=2/5 quiz5_q1=2/2 quiz5_q2=2/2 quiz5_q3=0/2 quiz5_q4=0/2
+s1041,stacks and queues,5,11,16,68.8,true,midterm_q10=4/5 midterm_q3=5/5 quiz3_q1=2/2 quiz3_q2=0/2 quiz3_q3=0/2
+s1041,trees,3,9,12,75.0,true,midterm_q4=5/5 midterm_q8=4/5 quiz3_q5=0/2
+s1042,arrays,4,5,11,45.5,true,midterm_q1=5/5 quiz1_q3=0/2 quiz1_q4=0/2 quiz2_q5=0/2
+s1042,big-o,4,6,8,75.0,true,quiz1_q1=0/2 quiz1_q2=2/2 quiz1_q5=2/2 quiz4_q5=2/2
+s1042,hashing,5,13,13,100.0,true,midterm_q5=5/5 quiz4_q1=2/2 quiz4_q2=2/2 quiz4_q3=2/2 quiz4_q4=2/2
+s1042,heaps,1,0,2,0.0,false,quiz5_q5=0/2
+s1042,linked lists,6,12,18,66.7,true,midterm_q2=5/5 midterm_q7=3/5 quiz2_q1=0/2 quiz2_q2=0/2 quiz2_q3=2/2 quiz2_q4=2/2
+s1042,recursion,6,8,18,44.4,true,midterm_q6=5/5 midterm_q9=1/5 quiz5_q1=0/2 quiz5_q2=2/2 quiz5_q3=0/2 quiz5_q4=0/2
+s1042,stacks and queues,5,7,16,43.8,true,midterm_q10=3/5 midterm_q3=0/5 quiz3_q1=0/2 quiz3_q2=2/2 quiz3_q3=2/2
+s1042,trees,3,7,12,58.3,true,midterm_q4=5/5 midterm_q8=2/5 quiz3_q5=0/2
+s1043,arrays,4,6,11,54.5,true,midterm_q1=0/5 quiz1_q3=2/2 quiz1_q4=2/2 quiz2_q5=2/2
+s1043,big-o,4,8,8,100.0,true,quiz1_q1=2/2 quiz1_q2=2/2 quiz1_q5=2/2 quiz4_q5=2/2
+s1043,hashing,5,13,13,100.0,true,midterm_q5=5/5 quiz4_q1=2/2 quiz4_q2=2/2 quiz4_q3=2/2 quiz4_q4=2/2
+s1043,heaps,1,2,2,100.0,false,quiz5_q5=2/2
+s1043,linked lists,6,16,18,88.9,true,midterm_q2=5/5 midterm_q7=5/5 quiz2_q1=2/2 quiz2_q2=0/2 quiz2_q3=2/2 quiz2_q4=2/2
+s1043,recursion,6,13,18,72.2,true,midterm_q6=5/5 midterm_q9=4/5 quiz5_q1=2/2 quiz5_q2=0/2 quiz5_q3=0/2 quiz5_q4=2/2
+s1043,stacks and queues,5,12,16,75.0,true,midterm_q10=3/5 midterm_q3=5/5 quiz3_q1=2/2 quiz3_q2=2/2 quiz3_q3=0/2
+s1043,trees,3,11,12,91.7,true,midterm_q4=5/5 midterm_q8=4/5 quiz3_q5=2/2
+s1044,arrays,3,6,6,100.0,true,quiz1_q3=2/2 quiz1_q4=2/2 quiz2_q5=2/2
+s1044,big-o,4,8,8,100.0,true,quiz1_q1=2/2 quiz1_q2=2/2 quiz1_q5=2/2 quiz4_q5=2/2
+s1044,hashing,4,8,8,100.0,true,quiz4_q1=2/2 quiz4_q2=2/2 quiz4_q3=2/2 quiz4_q4=2/2
+s1044,heaps,1,2,2,100.0,false,quiz5_q5=2/2
+s1044,linked lists,4,8,8,100.0,true,quiz2_q1=2/2 quiz2_q2=2/2 quiz2_q3=2/2 quiz2_q4=2/2
+s1044,recursion,4,8,8,100.0,true,quiz5_q1=2/2 quiz5_q2=2/2 quiz5_q3=2/2 quiz5_q4=2/2
+s1044,stacks and queues,3,6,6,100.0,true,quiz3_q1=2/2 quiz3_q2=2/2 quiz3_q3=2/2
+s1044,trees,1,2,2,100.0,false,quiz3_q5=2/2
+s1045,arrays,4,6,11,54.5,true,midterm_q1=0/5 quiz1_q3=2/2 quiz1_q4=2/2 quiz2_q5=2/2
+s1045,big-o,4,6,8,75.0,true,quiz1_q1=2/2 quiz1_q2=0/2 quiz1_q5=2/2 quiz4_q5=2/2
+s1045,hashing,5,11,13,84.6,true,midterm_q5=5/5 quiz4_q1=2/2 quiz4_q2=2/2 quiz4_q3=2/2 quiz4_q4=0/2
+s1045,heaps,1,2,2,100.0,false,quiz5_q5=2/2
+s1045,linked lists,6,8,18,44.4,true,midterm_q2=0/5 midterm_q7=4/5 quiz2_q1=0/2 quiz2_q2=0/2 quiz2_q3=2/2 quiz2_q4=2/2
+s1045,recursion,6,12,18,66.7,true,midterm_q6=5/5 midterm_q9=3/5 quiz5_q1=0/2 quiz5_q2=2/2 quiz5_q3=2/2 quiz5_q4=0/2
+s1045,stacks and queues,5,12,16,75.0,true,midterm_q10=3/5 midterm_q3=5/5 quiz3_q1=0/2 quiz3_q2=2/2 quiz3_q3=2/2
+s1045,trees,3,5,12,41.7,true,midterm_q4=0/5 midterm_q8=3/5 quiz3_q5=2/2
+s1046,arrays,4,4,11,36.4,true,midterm_q1=0/5 quiz1_q3=0/2 quiz1_q4=2/2 quiz2_q5=2/2
+s1046,big-o,4,6,8,75.0,true,quiz1_q1=2/2 quiz1_q2=2/2 quiz1_q5=2/2 quiz4_q5=0/2
+s1046,hashing,5,11,13,84.6,true,midterm_q5=5/5 quiz4_q1=2/2 quiz4_q2=0/2 quiz4_q3=2/2 quiz4_q4=2/2
+s1046,heaps,1,2,2,100.0,false,quiz5_q5=2/2
+s1046,linked lists,6,15,18,83.3,true,midterm_q2=5/5 midterm_q7=4/5 quiz2_q1=2/2 quiz2_q2=2/2 quiz2_q3=0/2 quiz2_q4=2/2
+s1046,recursion,6,8,18,44.4,true,midterm_q6=0/5 midterm_q9=2/5 quiz5_q1=2/2 quiz5_q2=2/2 quiz5_q3=2/2 quiz5_q4=0/2
+s1046,stacks and queues,5,16,16,100.0,true,midterm_q10=5/5 midterm_q3=5/5 quiz3_q1=2/2 quiz3_q2=2/2 quiz3_q3=2/2
+s1046,trees,3,8,12,66.7,true,midterm_q4=5/5 midterm_q8=3/5 quiz3_q5=0/2
+s1047,arrays,4,11,11,100.0,true,midterm_q1=5/5 quiz1_q3=2/2 quiz1_q4=2/2 quiz2_q5=2/2
+s1047,big-o,4,8,8,100.0,true,quiz1_q1=2/2 quiz1_q2=2/2 quiz1_q5=2/2 quiz4_q5=2/2
+s1047,hashing,5,11,13,84.6,true,midterm_q5=5/5 quiz4_q1=2/2 quiz4_q2=2/2 quiz4_q3=2/2 quiz4_q4=0/2
+s1047,heaps,1,2,2,100.0,false,quiz5_q5=2/2
+s1047,linked lists,6,18,18,100.0,true,midterm_q2=5/5 midterm_q7=5/5 quiz2_q1=2/2 quiz2_q2=2/2 quiz2_q3=2/2 quiz2_q4=2/2
+s1047,recursion,6,15,18,83.3,true,midterm_q6=5/5 midterm_q9=2/5 quiz5_q1=2/2 quiz5_q2=2/2 quiz5_q3=2/2 quiz5_q4=2/2
+s1047,stacks and queues,5,13,16,81.3,true,midterm_q10=4/5 midterm_q3=5/5 quiz3_q1=2/2 quiz3_q2=0/2 quiz3_q3=2/2
+s1047,trees,3,10,12,83.3,true,midterm_q4=5/5 midterm_q8=3/5 quiz3_q5=2/2

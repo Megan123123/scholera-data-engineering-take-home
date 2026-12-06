@@ -1,0 +1,9 @@
+topic,questions_so_far,judged,students,mean_pct_everyone,mean_pct,students_below_60,share_below_60,struggling
+recursion,6,true,46,59.8,61.1,21,45.7,true
+trees,3,true,45,78.1,77.6,14,31.1,false
+arrays,4,true,47,78.4,78.4,11,23.4,false
+stacks and queues,5,true,46,79.1,78.8,9,19.6,false
+big-o,4,true,47,83.0,83.0,8,17.0,false
+hashing,5,true,47,81.5,81.5,7,14.9,false
+linked lists,6,true,45,79.4,80.2,5,11.1,false
+heaps,1,false,0,78.3,,0,,false

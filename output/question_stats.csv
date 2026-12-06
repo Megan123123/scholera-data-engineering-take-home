@@ -1,0 +1,36 @@
+assessment_id,question_id,topic,kind,points,answer_key,graded,ungraded,pct_correct,discrimination,most_common_answer,pct_most_common
+midterm,midterm_q1,arrays,multiple_choice,5,D,46,0,78.3,0.47,D,78.3
+midterm,midterm_q2,linked lists,multiple_choice,5,C,46,0,82.6,0.38,C,82.6
+midterm,midterm_q3,stacks and queues,multiple_choice,5,B,46,0,80.4,0.57,B,80.4
+midterm,midterm_q4,trees,multiple_choice,5,D,46,0,78.3,0.46,D,78.3
+midterm,midterm_q5,hashing,multiple_choice,5,C,46,0,80.4,0.41,C,80.4
+midterm,midterm_q6,recursion,multiple_choice,5,B,46,0,60.9,0.18,B,60.9
+midterm,midterm_q7,linked lists,written,5,,46,0,80.9,0.55,,
+midterm,midterm_q8,trees,written,5,,46,0,74.3,0.46,,
+midterm,midterm_q9,recursion,written,5,,41,5,53.7,0.35,,
+midterm,midterm_q10,stacks and queues,written,5,,46,0,80.0,0.51,,
+quiz1,quiz1_q1,big-o,multiple_choice,2,C,47,0,89.4,0.24,C,89.4
+quiz1,quiz1_q2,big-o,multiple_choice,2,B,47,0,80.9,0.24,B,80.9
+quiz1,quiz1_q3,arrays,multiple_choice,2,A,47,0,87.2,0.13,A,87.2
+quiz1,quiz1_q4,arrays,multiple_choice,2,A,47,0,74.5,0.54,A,74.5
+quiz1,quiz1_q5,big-o,multiple_choice,2,C,47,0,80.9,0.37,C,80.9
+quiz2,quiz2_q1,linked lists,multiple_choice,2,C,45,0,82.2,0.29,C,82.2
+quiz2,quiz2_q2,linked lists,multiple_choice,2,C,45,0,71.1,0.26,C,71.1
+quiz2,quiz2_q3,linked lists,multiple_choice,2,C,45,0,73.3,0.36,C,73.3
+quiz2,quiz2_q4,linked lists,multiple_choice,2,D,45,0,80.0,0.37,D,80.0
+quiz2,quiz2_q5,arrays,multiple_choice,2,A,45,0,73.3,0.47,A,73.3
+quiz3,quiz3_q1,stacks and queues,multiple_choice,2,B,46,0,73.9,0.26,B,73.9
+quiz3,quiz3_q2,stacks and queues,multiple_choice,2,B,46,0,76.1,0.28,B,76.1
+quiz3,quiz3_q3,stacks and queues,multiple_choice,2,A,46,0,78.3,0.49,A,78.3
+quiz3,quiz3_q4,trees,multiple_choice,2,B,46,0,17.4,-0.3,C,78.3
+quiz3,quiz3_q5,trees,multiple_choice,2,B,46,0,84.8,0.41,B,84.8
+quiz4,quiz4_q1,hashing,multiple_choice,2,D,47,0,83.0,0.31,D,83.0
+quiz4,quiz4_q2,hashing,multiple_choice,2,B,47,0,76.6,0.45,B,76.6
+quiz4,quiz4_q3,hashing,multiple_choice,2,B,47,0,85.1,0.33,B,85.1
+quiz4,quiz4_q4,hashing,multiple_choice,2,B,47,0,83.0,0.28,B,83.0
+quiz4,quiz4_q5,big-o,multiple_choice,2,B,47,0,80.9,0.46,B,80.9
+quiz5,quiz5_q1,recursion,multiple_choice,2,B,46,0,63.0,0.29,B,63.0
+quiz5,quiz5_q2,recursion,multiple_choice,2,B,46,0,65.2,0.22,B,65.2
+quiz5,quiz5_q3,recursion,multiple_choice,2,D,46,0,58.7,0.28,D,58.7
+quiz5,quiz5_q4,recursion,multiple_choice,2,A,46,0,67.4,0.21,A,67.4
+quiz5,quiz5_q5,heaps,multiple_choice,2,B,46,0,78.3,0.26,B,78.3
