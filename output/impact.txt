@@ -1,0 +1,22 @@
+Our grades: 47 students, class mean 76.03
+
+1. Regrades, if both rows were summed:
+    5 of 5 grades change; largest: s1004 +2.40, s1013 +2.40, s1036 +2.40
+   Regrades, if the original score were kept:
+    5 of 5 grades change; largest: s1004 -0.60, s1011 -0.60, s1013 -0.60
+    (s1028: midterm not graded yet, so the regrade can't change the grade today)
+2. Test accounts, if graded: [('s9001', 99.4), ('s9002', 95.2)]
+    section A: mean 75.87 without them, 76.81 with them (n=25)
+    section B: mean 76.15 without them, 77.06 with them (n=21)
+    section C: mean 76.49 without them, 76.49 with them (n=3)
+3. quiz3_q4 rescored with key C instead of B:
+    32 of 47 grades change; largest: s1001 +2.14, s1009 +2.14, s1012 +2.14
+4. Not-yet-graded work counted as 0:
+    12 of 47 grades change; largest: s1001 -27.11, s1009 -26.47, s1027 -22.50
+   Partly graded midterm summed as if complete (blank = 0):
+    5 of 47 grades change; largest: s1027 -7.50, s1009 -4.27, s1028 -1.01
+5. Lateness rounded down (1 min late = 0 days):
+    15 of 47 grades change; largest: s1034 +2.00, s1041 +1.50, s1002 +1.33
+6. Not-yet-due quiz6 and hw4 counted as missing (0):
+    47 of 47 grades change; largest: s1012 -16.57, s1001 -15.52, s1027 -15.43
+7. Section sizes: [('A', 24), ('B', 20), ('C', 3)]
