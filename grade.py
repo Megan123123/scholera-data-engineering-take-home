@@ -67,6 +67,12 @@ def build(rules):
         WHERE status = 'active' AND student_id NOT IN ({excluded})
     """)
 
+    # What-if only: rescore multiple-choice questions against a different key.
+    # Empty by default, so the recorded scores are used.
+    overrides = rules.get("what_if", {}).get("answer_key_overrides", {})
+    rows = ", ".join(f"('{q}', '{k}')" for q, k in overrides.items()) or "(NULL, NULL)"
+    con.execute(f"CREATE TABLE key_overrides AS SELECT * FROM (VALUES {rows}) t(question_id, new_key)")
+
     # Rule 1a. One row per student per question: the most recent graded score.
     # A regrade adds a second row to responses; summing both would double count.
     # Anything submitted or graded after the export time is ignored.
@@ -74,10 +80,14 @@ def build(rules):
         CREATE TABLE latest_responses AS
         SELECT r.response_id, r.student_id, r.question_id, q.number, q.assessment_id, q.topic,
                q.points, r.answer, r.submitted_at, r.graded_at,
-               CASE WHEN r.graded_at <= {as_of} THEN r.score END AS score
+               CASE WHEN r.graded_at > {as_of} OR r.score IS NULL THEN NULL
+                    WHEN k.new_key IS NOT NULL THEN CASE WHEN r.answer = k.new_key THEN q.points ELSE 0 END
+                    ELSE r.score END AS score
         FROM src.responses r
         JOIN src.questions q USING (question_id)
         JOIN roster USING (student_id)
+        LEFT JOIN key_overrides k
+               ON k.question_id = r.question_id AND q.kind = 'multiple_choice'
         WHERE r.submitted_at <= {as_of}
         QUALIFY row_number() OVER (
             PARTITION BY r.student_id, r.question_id
