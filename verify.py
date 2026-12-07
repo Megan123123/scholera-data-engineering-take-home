@@ -13,7 +13,10 @@ that shouldn't count is counted, and every regrade landed.
 import csv
 import math
 import sys
-import tomllib
+try:
+    import tomllib  # Python 3.11+
+except ModuleNotFoundError:  # Python 3.9/3.10: pip install tomli
+    import tomli as tomllib
 from collections import defaultdict
 from datetime import datetime
 

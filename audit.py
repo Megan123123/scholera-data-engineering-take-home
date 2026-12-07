@@ -7,7 +7,10 @@ Each check prints the actual rows, so the problems in DATA_ISSUES.md can be
 shown straight from the source data.
 """
 import sys
-import tomllib
+try:
+    import tomllib  # Python 3.11+
+except ModuleNotFoundError:  # Python 3.9/3.10: pip install tomli
+    import tomli as tomllib
 
 import duckdb
 
